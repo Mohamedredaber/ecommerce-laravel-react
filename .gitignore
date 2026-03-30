@@ -1,0 +1,75 @@
+# ========================
+# SYSTEM FILES
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# ENV FILES
+# ========================
+.env
+.env.*
+!.env.example
+
+# ========================
+# LARAVEL
+# ========================
+/vendor/
+/node_modules/
+/public/storage
+/storage/*.key
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/bootstrap/cache/*.php
+
+# ========================
+# LOGS
+# ========================
+*.log
+
+# ========================
+# IDE / EDITORS
+# ========================
+/.idea
+/.vscode
+*.sublime-project
+*.sublime-workspace
+
+# ========================
+# FRONTEND (VITE / REACT)
+# ========================
+/frontecom/node_modules/
+/frontecom/dist/
+/frontecom/.vite/
+/frontecom/.vite-temp/
+
+# Build files
+/frontecom/build/
+
+# ========================
+# NPM / YARN
+# ========================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# CACHE
+# ========================
+.cache
+*.cache
+
+# ========================
+# TESTS
+# ========================
+/phpunit.xml
+.phpunit.result.cache
+
+# ========================
+# OS / TEMP
+# ========================
+*.swp
+*.swo
+*~
